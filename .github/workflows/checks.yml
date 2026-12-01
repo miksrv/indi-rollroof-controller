@@ -101,7 +101,7 @@ jobs:
           persist-credentials: false
 
       - name: Compile sketch
-        uses: arduino/compile-sketches@d7af6619a62e765d91f0a4d65b40cf061537a15d # v1.1.3
+        uses: arduino/compile-sketches@3f3921bad94c706a153e6d7294445b49d7f76a63 # v1.1.4
         with:
           fqbn: arduino:avr:uno
           sketch-paths: |
